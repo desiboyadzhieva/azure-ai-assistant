@@ -1,0 +1,120 @@
+# Preventive Maintenance Schedule for CVD Deposition System
+
+This document outlines the preventive maintenance (PM) schedule for the Chemical Vapor Deposition (CVD) system, ensuring optimal performance, reliability, and longevity. Adherence to this schedule will minimize downtime and maintain process integrity.
+
+---
+
+## **Daily Maintenance Tasks**
+### **1. System Inspection**
+- **Objective**: Ensure proper operation and identify early signs of wear or failure.
+- **Steps**:
+  1. Visually inspect the reactor chamber viewport for deposition buildup or discoloration.
+  2. Check for any visible leaks in gas lines, fittings, and connections.
+  3. Verify that all system interlocks are functional.
+  4. Confirm that the system pressure is within the specified range: **10^-3 to 10^-6 Torr** (depending on process requirements).
+  5. Inspect the cooling water flow rate and temperature. Ensure flow rate is **>3.5 L/min** and temperature is **18–22°C**.
+  6. Check gas cylinder pressures and ensure they are above the minimum threshold:
+     - Process Gas 1 (e.g., SiH₄): **>500 psi**
+     - Process Gas 2 (e.g., NH₃): **>400 psi**
+     - Carrier Gas (e.g., N₂): **>600 psi**
+
+- **Time Estimate**: 15 minutes.
+
+---
+
+## **Weekly Maintenance Tasks**
+### **1. Filter and Trap Cleaning**
+- **Objective**: Prevent contamination and maintain gas flow integrity.
+- **Steps**:
+  1. Remove and inspect the foreline trap (Part No. FLT-2001).
+  2. Clean the trap using isopropyl alcohol (IPA) and dry thoroughly.
+  3. Reinstall the trap and tighten to **15 ft-lbs** using a calibrated torque wrench.
+  4. Replace the gas line particulate filters if pressure drop exceeds 10% of baseline.
+
+- **Time Estimate**: 30 minutes.
+
+### **2. System Performance Verification**
+- **Objective**: Ensure the system is operating within specification.
+- **Steps**:
+  1. Run a test deposition cycle using a dummy wafer.
+  2. Measure film thickness uniformity and verify it is within ±2% across the wafer.
+  3. Record system performance parameters in the maintenance log.
+
+- **Time Estimate**: 45 minutes.
+
+---
+
+## **Monthly Maintenance Tasks**
+### **1. Reactor Chamber Cleaning**
+- **Objective**: Remove deposition buildup to maintain process consistency.
+- **Steps**:
+  1. Vent the system and open the reactor chamber.
+  2. Remove the quartz liner (Part No. QL-3002) and clean it using a 10% HF solution. Rinse thoroughly with deionized water and dry.
+  3. Inspect the chamber walls for deposition or damage. Clean using a non-abrasive pad and IPA.
+  4. Reassemble the chamber and torque all bolts to **25 ft-lbs**.
+
+- **Time Estimate**: 3 hours.
+
+### **2. Gas Line Inspection**
+- **Objective**: Detect and address leaks or contamination in the gas delivery system.
+- **Steps**:
+  1. Perform a helium leak test on all gas lines and fittings. Ensure leak rate is **<1x10^-9 Torr-L/s**.
+  2. Replace any damaged or worn O-rings (Part No. OR-1005).
+  3. Verify mass flow controller (MFC) calibration using a flow meter. Adjust if deviation exceeds ±2%.
+
+- **Time Estimate**: 2 hours.
+
+---
+
+## **Quarterly Maintenance Tasks**
+### **1. Pump Service**
+- **Objective**: Maintain vacuum pump performance and prevent contamination.
+- **Steps**:
+  1. Inspect the rotary vane pump oil level and quality. Replace oil if it appears cloudy or dark.
+     - Recommended oil: UltraVac 19 (Part No. UV-19).
+     - Oil capacity: **1.5 liters**.
+  2. Replace the pump exhaust filter (Part No. EF-4001).
+  3. Check pump belt tension and adjust to **50–60 Hz** frequency.
+
+- **Time Estimate**: 2 hours.
+
+### **2. Heater Calibration**
+- **Objective**: Ensure uniform heating for consistent deposition.
+- **Steps**:
+  1. Measure heater temperature uniformity using a calibrated thermocouple.
+  2. Adjust heater zones to achieve ±1°C uniformity across the wafer.
+  3. Update the temperature calibration file in the system controller.
+
+- **Time Estimate**: 1.5 hours.
+
+---
+
+## **Annual Maintenance Tasks**
+### **1. Full Chamber Rebuild**
+- **Objective**: Restore the reactor chamber to factory specifications.
+- **Steps**:
+  1. Disassemble the reactor chamber completely, including all internal components.
+  2. Replace all O-rings (Part No. OR-1005) and seals (Part No. SL-2003).
+  3. Inspect and replace worn components, including the showerhead (Part No. SH-5004) and gas injectors (Part No. GI-6002).
+  4. Clean all surfaces with IPA and reassemble the chamber.
+  5. Torque chamber bolts to **25 ft-lbs** and perform a helium leak test.
+
+- **Time Estimate**: 8 hours.
+
+### **2. System Software Update**
+- **Objective**: Ensure the system software is up-to-date with the latest features and bug fixes.
+- **Steps**:
+  1. Backup all system settings and recipes.
+  2. Install the latest software version from the manufacturer.
+  3. Verify system functionality and restore settings.
+
+- **Time Estimate**: 2 hours.
+
+---
+
+## **Additional Notes**
+- Always wear appropriate personal protective equipment (PPE) when performing maintenance tasks, including gloves, safety glasses, and lab coats.
+- Record all maintenance activities, including part replacements and calibration results, in the system maintenance log.
+- Use only manufacturer-approved replacement parts and tools to ensure system integrity.
+
+By following this preventive maintenance schedule, the CVD system will operate reliably, delivering consistent performance and minimizing unplanned downtime.

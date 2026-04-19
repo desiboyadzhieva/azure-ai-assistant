@@ -1,0 +1,167 @@
+# Troubleshooting Guide for CVD Deposition System
+
+This troubleshooting guide provides detailed instructions for diagnosing and resolving issues with your Chemical Vapor Deposition (CVD) system. The guide includes 15 specific error codes categorized into vacuum errors, temperature faults, gas flow alarms, and interlock triggers. Each error code includes a description, probable causes, resolution steps, and escalation criteria.
+
+---
+
+## **Error Codes and Troubleshooting Procedures**
+
+### **Vacuum Errors**
+
+#### **E001: Vacuum Pump Failure**
+- **Description:** The vacuum pump is not reaching the required base pressure.
+- **Probable Causes:**
+  1. Pump malfunction.
+  2. Leaks in the vacuum chamber.
+  3. Blocked or contaminated pump filters.
+- **Resolution Steps:**
+  1. Verify that the pump is powered on and operational.
+  2. Inspect the vacuum chamber for visible leaks or loose flanges.
+  3. Check and clean the pump filters.
+  4. Perform a helium leak test to identify potential leaks.
+  5. Restart the vacuum pump and monitor pressure readings.
+- **Escalation:** If the issue persists after completing the above steps, contact field service for pump repair or replacement.
+
+#### **E002: Chamber Pressure Not Achieved**
+- **Description:** The chamber cannot reach the target process pressure.
+- **Probable Causes:**
+  1. Leaks in the chamber or gas lines.
+  2. Faulty pressure sensor.
+  3. Incorrect gas flow settings.
+- **Resolution Steps:**
+  1. Inspect all seals, gaskets, and fittings for leaks.
+  2. Verify the calibration of the pressure sensor.
+  3. Check gas flow settings in the system software.
+  4. Run a test process to confirm pressure stability.
+- **Escalation:** Escalate to field service if the pressure sensor requires replacement or if leaks cannot be resolved.
+
+---
+
+### **Temperature Faults**
+
+#### **E003: Heater Overtemperature**
+- **Description:** The heater temperature exceeds the setpoint.
+- **Probable Causes:**
+  1. Faulty thermocouple or temperature sensor.
+  2. Malfunctioning heater control module.
+  3. Incorrect temperature setpoint.
+- **Resolution Steps:**
+  1. Verify the temperature setpoint in the system software.
+  2. Inspect the thermocouple for damage or disconnection.
+  3. Test the heater control module functionality.
+  4. Replace faulty components as needed.
+- **Escalation:** Contact field service if the heater control module requires replacement.
+
+#### **E004: Heater Undershoot**
+- **Description:** The heater temperature is below the setpoint.
+- **Probable Causes:**
+  1. Insufficient power supply to the heater.
+  2. Damaged heating element.
+  3. Faulty temperature sensor.
+- **Resolution Steps:**
+  1. Check the power supply and connections to the heater.
+  2. Inspect the heating element for visible damage.
+  3. Replace the temperature sensor if necessary.
+- **Escalation:** Escalate to field service if the heating element needs replacement.
+
+---
+
+### **Gas Flow Alarms**
+
+#### **E005: Gas Flow Rate Too High**
+- **Description:** Gas flow exceeds the configured maximum limit.
+- **Probable Causes:**
+  1. Malfunctioning mass flow controller (MFC).
+  2. Incorrect gas flow configuration.
+- **Resolution Steps:**
+  1. Verify gas flow settings in the system software.
+  2. Inspect the MFC for calibration or mechanical issues.
+  3. Replace the MFC if necessary.
+- **Escalation:** Contact field service for MFC calibration or replacement.
+
+#### **E006: Gas Flow Rate Too Low**
+- **Description:** Gas flow is below the configured minimum limit.
+- **Probable Causes:**
+  1. Blocked gas line or filter.
+  2. Faulty MFC.
+  3. Insufficient gas supply.
+- **Resolution Steps:**
+  1. Check the gas supply pressure and ensure the cylinder is not empty.
+  2. Inspect gas lines and filters for blockages.
+  3. Test the MFC for proper operation.
+- **Escalation:** Escalate to field service if the MFC or gas lines require replacement.
+
+---
+
+### **Interlock Triggers**
+
+#### **E007: Door Interlock Open**
+- **Description:** The system detects that the chamber door is not securely closed.
+- **Probable Causes:**
+  1. Misaligned door sensor.
+  2. Faulty interlock switch.
+- **Resolution Steps:**
+  1. Inspect the door alignment and ensure it is fully closed.
+  2. Test the interlock switch for proper operation.
+  3. Replace the interlock switch if necessary.
+- **Escalation:** Contact field service if the door sensor requires adjustment or replacement.
+
+#### **E008: Emergency Stop Activated**
+- **Description:** The emergency stop button has been pressed.
+- **Probable Causes:**
+  1. Operator error.
+  2. Faulty emergency stop circuit.
+- **Resolution Steps:**
+  1. Verify that the emergency stop button is released.
+  2. Inspect the emergency stop circuit for wiring issues.
+  3. Reset the system and resume operation.
+- **Escalation:** Escalate to field service if the emergency stop circuit requires repair.
+
+---
+
+### **Additional Error Codes**
+
+#### **E009: Cooling Water Flow Low**
+- **Description:** Insufficient cooling water flow detected.
+- **Probable Causes:** Blocked water lines, pump failure.
+- **Resolution:** Check water supply, clean lines, and inspect the pump.
+
+#### **E010: RF Power Supply Fault**
+- **Description:** RF generator reports a fault.
+- **Probable Causes:** Overload, cable damage.
+- **Resolution:** Inspect RF cables and connections, reset the generator.
+
+#### **E011: Substrate Rotation Failure**
+- **Description:** Substrate holder is not rotating.
+- **Probable Causes:** Motor failure, mechanical obstruction.
+- **Resolution:** Inspect the motor and holder for obstructions.
+
+#### **E012: Gas Leak Detected**
+- **Description:** Gas leak detected by the system.
+- **Probable Causes:** Loose fittings, damaged seals.
+- **Resolution:** Tighten fittings, replace seals.
+
+#### **E013: Software Communication Error**
+- **Description:** Loss of communication between system modules.
+- **Probable Causes:** Network cable disconnection, software bug.
+- **Resolution:** Check cable connections, restart software.
+
+#### **E014: Process Timeout**
+- **Description:** Process did not complete within the expected time.
+- **Probable Causes:** System malfunction, incorrect recipe.
+- **Resolution:** Verify recipe settings, inspect system components.
+
+#### **E015: Power Supply Fault**
+- **Description:** Power supply voltage out of range.
+- **Probable Causes:** Power surge, faulty power supply unit.
+- **Resolution:** Check input power, replace the power supply unit.
+
+---
+
+## **When to Escalate to Field Service**
+Escalate to field service if:
+1. The issue persists after completing all resolution steps.
+2. Specialized tools or expertise are required (e.g., pump repair, MFC calibration).
+3. Replacement of critical components (e.g., RF generator, power supply) is necessary.
+
+For further assistance, contact the field service team at [support contact information].
